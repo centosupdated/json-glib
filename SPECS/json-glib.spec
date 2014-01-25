@@ -2,7 +2,7 @@
 
 Name:		json-glib
 Version:	0.16.0
-Release:	1%{?dist}
+Release:	3%{?dist}
 Summary:	Library for JavaScript Object Notation format
 
 Group:		System Environment/Libraries
@@ -73,6 +73,12 @@ cp -a doc/reference/html/* $RPM_BUILD_ROOT%{_datadir}/gtk-doc/html/%{name}/
 
 
 %changelog
+* Fri Jan 24 2014 Daniel Mach <dmach@redhat.com> - 0.16.0-3
+- Mass rebuild 2014-01-24
+
+* Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 0.16.0-2
+- Mass rebuild 2013-12-27
+
 * Tue Apr 16 2013 Kalev Lember <kalevlember@gmail.com> - 0.16.0-1
 - Update to 0.16.0
 - Don't depend on gtk-doc (#604377)
